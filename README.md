@@ -1,7 +1,9 @@
+<p align="center">
+  <img src="banner.svg" alt="Data Engineer and BI Consultant" width="100%">
+</p>
+
+
 <h1 align="center">Hi, I'm Thobani | Data Engineer & BI Developer</h1>
-
-<p align="center">15 years in banking, insurance and financial reporting.</p>
-
 
 ---
 
